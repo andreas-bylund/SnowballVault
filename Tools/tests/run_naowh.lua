@@ -114,7 +114,7 @@ local ok, err = pcall(function() mock.click(f.tabValue); mock.click(f.tabWhere) 
 check(ok, "both views open in the Naowh look (" .. tostring(err) .. ")")
 ns.Alerts.Popup(true)
 local a = ns.UI_Alert.frame
-check(a and a:IsShown() and calls.backdrop[a] and calls.titleBar[a] == "Snowball mail is running out" and a.ok.nwBorder,
+check(a and a:IsShown() and calls.backdrop[a] and calls.titleBar[a] == "Snowball mail needs attention" and a.ok.nwBorder,
   "the warning window has the Naowh look too")
 check(W.SkinErrors == nil, "no painter errors (" .. tostring(W.SkinLastError) .. ")")
 

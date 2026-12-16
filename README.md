@@ -91,8 +91,9 @@ such as returning the letters early, until the buyer opens its own mailbox.
 
 A window in the same style as the rested warning in Bylund Forever. It shows:
 
-- Returned letters, always: they have to be taken out and mailed again. With few days left they are marked
-  **URGENT**.
+- Returned letters, always, from the moment they come back and whatever the days left: they are the ones that
+  can be deleted, so they have to be taken out and mailed again. The *Warn at* setting does not apply to them.
+  With few days left they are marked **URGENT**.
 - Stored letters with at most *Warn at* days left (default 5): they go back to the sender soon.
 
 **OK** or closing the window marks it as seen until your next login. **Remind me...** hides it for 15 minutes to

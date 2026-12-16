@@ -2,7 +2,7 @@
 ## Title: Snowball Vault
 ## Notes: Buy snowballs in bulk, mail them to a storage alt and get warned before the mail runs out. /snowball
 ## Author: Andreas Bylund
-## Version: 0.4.1
+## Version: 0.4.2
 ## OptionalDeps: Auctionator, NaowhForever, EllesmereUI
 ## X-License: GPL-3.0-or-later
 ## SavedVariables: SnowballVaultDB

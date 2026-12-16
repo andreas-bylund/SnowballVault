@@ -3,7 +3,7 @@ local ADDON, ns = ...
 -- spelets händelser skickas vidare under sitt eget namn, och egna heter "Init", "Login", "DataChanged", "JobChanged".
 local W = ns.W
 
-ns.VERSION = "0.4.1"
+ns.VERSION = "0.4.2"
 ns.ITEM = 17202                                     -- Snowball
 ns.ICON = "Interface\\Icons\\INV_Ammo_Snowball"
 ns.MAIL_DAYS = 30                                   -- så länge ligger ett brev innan det går ut

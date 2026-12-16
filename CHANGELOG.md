@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2 - 2026-12-16
+- The warning window is now titled **Snowball mail needs attention**, and says that returned letters are always
+  shown, whatever the days left. It looked like a bug when a letter with 30 days left was listed.
+- The tooltip on **Warn at** says that the setting applies to letters still in storage.
 ## 0.4.1 - 2026-12-16
 - The warning window is drawn a layer above the main window. Both used the same layer, so with **Show warning** the
   two were drawn into each other when they were in the same place.

@@ -1,5 +1,5 @@
 local ADDON, ns = ...
--- Popup-fönstret "Snowball mail is running out" (Alerts.lua bestämmer när). En rad per grupp av brev: antal,
+-- Popup-fönstret "Snowball mail needs attention" (Alerts.lua bestämmer när). En rad per grupp av brev: antal,
 -- var de ligger och hur lång tid som är kvar. Knappar: OK (sett), Remind me... (15 min-2 h), Open (huvudfönstret).
 -- Esc och krysset = OK.
 local W = ns.W
@@ -10,7 +10,7 @@ local ROW, MAX_ROWS, WIDTH = 40, 6, 470
 
 function UI_Alert:Build()
   if self.frame then return end
-  local f = W.Window(ADDON .. "Alert", "Snowball mail is running out", WIDTH, 240, { db = ns.db.alertWindow, onHide = function()
+  local f = W.Window(ADDON .. "Alert", "Snowball mail needs attention", WIDTH, 240, { db = ns.db.alertWindow, onHide = function()
     if not UI_Alert.quiet and not UI_Alert.empty then ns.Alerts.Dismiss(ns.db, UI_Alert.list) end
   end })
   self.frame = f
@@ -61,20 +61,20 @@ function UI_Alert:Fill(list)
     local t = ns.Store.Totals(ns.db, ns.Now(), ns.MAIL_DAYS)
     local days = tonumber(ns.db.settings.warnDays) or 5
     if t.next then
-      text = ("Nothing needs attention right now. Next: %s snowballs. %s.\n\nThis window opens by itself when letters have %d days left or fewer, and when returned letters are waiting."):format(
+      text = ("Nothing needs attention right now. Next: %s snowballs. %s.\n\nThis window opens by itself when letters in storage have %d days left or fewer, and as soon as letters have come back."):format(
         ns.Num(t.next.n), ns.Alerts.Describe(t.next, ns.Now()), days)
     else
-      text = ("No snowballs in the mail, so there is nothing to warn about.\n\nThis window opens by itself when letters have %d days left or fewer, and when returned letters are waiting."):format(days)
+      text = ("No snowballs in the mail, so there is nothing to warn about.\n\nThis window opens by itself when letters in storage have %d days left or fewer, and as soon as letters have come back."):format(days)
     end
   elseif returned > 0 then
-    text = ("%s snowballs are in returned mail. Returned mail is deleted when its time runs out: take them out and mail them again."):format(ns.Num(returned))
+    text = ("%s snowballs have come back: open a mailbox and press Renew. Returned mail is always shown here, whatever the days left, because it is deleted when its time runs out."):format(ns.Num(returned))
     if soon > 0 then text = text .. (" %s more go back to the sender soon."):format(ns.Num(soon)) end
   else
     text = ("%s snowballs go back to the sender within %d days. After that the sender has to mail them again."):format(ns.Num(soon), tonumber(ns.db.settings.warnDays) or 5)
   end
   f.intro:SetText(text)
   local rows = math.min(#list, MAX_ROWS)
-  f:SetSize(WIDTH, 52 + 18 + 12 + (self.empty and 84 or 44) + 10 + rows * ROW + 44 + (#list > MAX_ROWS and 14 or 0))
+  f:SetSize(WIDTH, 52 + 18 + 12 + (self.empty and 84 or (returned > 0 and (soon > 0 and 74 or 58) or 44)) + 10 + rows * ROW + 44 + (#list > MAX_ROWS and 14 or 0))
   f.list:Render(list, fill)
 end
 
