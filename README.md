@@ -6,6 +6,27 @@ the storage alt's mailbox becomes the vault. The only cost is the postage.
 
 Slash command: `/snowball` (or `/snowballvault`, `/sbv`). The minimap button opens the same window.
 
+Screenshots, a diagram of the loop and a demo video: <https://bylundgg.com/addons/snowball-vault>
+
+## Install
+
+1. Download the zip from <https://bylundgg.com/addons/snowball-vault>, or this repository as a zip from GitHub
+   (**Code**, then **Download ZIP**).
+2. Unzip it and put the folder in `World of Warcraft\_forever_\Interface\AddOns`. The folder must be named
+   `SnowballVault` and have `SnowballVault.toc` directly inside it. The zip from GitHub gives a folder named
+   `SnowballVault-main`: rename it.
+3. Restart the game, or type `/reload` if it is running. Snowball Vault is then in the addon list at the
+   character screen.
+
+## Use two alts, not your main
+
+Use two characters made for this: one alt that buys and mails, and one alt that stores. Do not buy and mail
+from your main.
+
+Every letter comes back to the character that sent it. A few thousand snowballs are many letters, and a
+mailbox shows at most 50 at a time. On your main they would fill the mailbox and push the mail you care about
+out of sight, such as auction house sales. On an alt that does nothing else, a full mailbox does no harm.
+
 ## How it works
 
 A letter with items stays in a mailbox for **30 days**. What happens then depends on the letter:
@@ -13,7 +34,7 @@ A letter with items stays in a mailbox for **30 days**. What happens then depend
 - A normal letter that runs out goes **back to the sender**, with 30 new days.
 - A **returned** letter that runs out is **deleted**, with everything in it.
 
-So the snowballs travel in a loop: the buyer mails them to the storage alt, 30 days later they come back, and
+So the snowballs travel in a loop: the buying alt mails them to the storage alt, 30 days later they come back, and
 the buyer has 30 days to take them out and mail them again. The returned letters in the buyer's mailbox are the
 ones that can be lost, and they are what Snowball Vault warns about.
 
