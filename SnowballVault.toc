@@ -1,0 +1,34 @@
+## Interface: 16001
+## Title: Snowball Vault
+## Notes: Buy snowballs in bulk, mail them to a storage alt and get warned before the mail runs out. /snowball
+## Author: Andreas Bylund
+## Version: 0.4.1
+## OptionalDeps: Auctionator, NaowhForever, EllesmereUI
+## X-License: GPL-3.0-or-later
+## SavedVariables: SnowballVaultDB
+## IconTexture: Interface\Icons\INV_Ammo_Snowball
+
+# BylundUI components (embedded copies, in BylundUI's own load order; each file fills ns.W)
+Libs\BylundUI\Theme.lua
+Libs\BylundUI\Skin.lua
+Libs\BylundUI\NaowhSkin.lua
+Libs\BylundUI\Base.lua
+Libs\BylundUI\Util.lua
+Libs\BylundUI\Buttons.lua
+Libs\BylundUI\Window.lua
+Libs\BylundUI\Lists.lua
+Libs\BylundUI\Popup.lua
+Libs\BylundUI\Dialogs.lua
+Libs\BylundUI\Minimap.lua
+Libs\BylundUI\Chart.lua
+
+Core.lua
+Store.lua
+Bags.lua
+Jobs.lua
+Value.lua
+Vendor.lua
+Mail.lua
+Alerts.lua
+UI_Alert.lua
+UI.lua
