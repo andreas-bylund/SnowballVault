@@ -1,5 +1,9 @@
 # Snowball Vault
 
+> **Probably patched.** Snowballs no longer seem to give mana from Judgement of Wisdom in World of Warcraft:
+> Forever, so there is no reason to stock up on them. The download on the website is turned off. The addon
+> still buys, mails and counts snowballs; the code is left here for anyone who wants to read it.
+
 Buy snowballs in bulk during Winter Veil, mail them to a storage alt, and get warned before the mail runs out.
 Snowball Vault is made for **World of Warcraft: Forever**. A mailbox holds far more than your bags and bank, so
 the storage alt's mailbox becomes the vault. The only cost is the postage.
@@ -10,8 +14,7 @@ Screenshots, a diagram of the loop and a demo video: <https://bylundgg.com/addon
 
 ## Install
 
-1. Download the zip from <https://bylundgg.com/addons/snowball-vault>, or this repository as a zip from GitHub
-   (**Code**, then **Download ZIP**).
+1. Download this repository as a zip from GitHub (**Code**, then **Download ZIP**).
 2. Unzip it and put the folder in `World of Warcraft\_forever_\Interface\AddOns`. The folder must be named
    `SnowballVault` and have `SnowballVault.toc` directly inside it. The zip from GitHub gives a folder named
    `SnowballVault-main`: rename it.
